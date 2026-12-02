@@ -13,8 +13,11 @@ def initialize_users():
 def add_user(users, username, password):
     """Menambahkan pengguna baru jika belum ada dalam kamus.
     Mengembalikan kamus pengguna yang diperbarui."""
-    # Tugas: jika pengguna sudah ada, kembalikan pesan - "Pengguna dengan username ini sudah terdaftar."
+    if username in users:
+        # Tugas: jika pengguna sudah ada, kembalikan pesan - "Pengguna dengan username ini sudah terdaftar."
+        return "Pengguna dengan username ini sudah terdaftar."
     # Tugas: jika pengguna belum ada dalam kamus, tambahkan entri baru ke kamus dengan kunci sebagai username dan nilai sebagai password.
+    users[username] = password
     return f"Pengguna baru {username} berhasil ditambahkan."
 
 def display_users(users):
